@@ -1,0 +1,50 @@
+body {
+    background-color: burlywood;
+    background-size: cover;
+    font-family: a;
+    text-align: center;
+    height: 100vh;
+}
+
+.container {
+    background: silver;
+    max-width: 80%;
+    margin: auto;
+    border: 3px solid black;
+    border-radius: 20px;
+}
+
+h1 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+button {
+    border: 2px solid black;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: black;
+    font-weight: bold;
+    width: 200px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+#increment-btn {
+    background: lightskyblue;
+}
+
+#save-btn {
+    background: lightseagreen;
+}
+
+#save-el {
+    font-weight: bold;
+}
+
